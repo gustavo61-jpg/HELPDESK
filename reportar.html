@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesa de Ayuda - Reportar Incidente</title>
+</head>
+<body>
+  <header>
+    <h1>Reportar incidente</h1>
+    <p>Formulario de captura de datos para registrar solicitudes de soporte.</p>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reportar.html" aria-current="page">Reportar incidente</a></li>
+        <li><a href="tickets.html">Consultar tickets</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="formulario">
+      <h2 id="formulario">Datos del reporte</h2>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Información del usuario</legend>
+
+          <p>
+            <label for="nombre">Nombre completo</label><br>
+            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="80" autocomplete="name">
+          </p>
+
+          <p>
+            <label for="correo">Correo electrónico institucional</label><br>
+            <input type="email" id="correo" name="correo" required autocomplete="email">
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono de contacto</label><br>
+            <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{7,10}" placeholder="Ejemplo: 3001234567">
+          </p>
+
+          <p>
+            <label for="area">Área o dependencia</label><br>
+            <input type="text" id="area" name="area" required maxlength="60">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Información del incidente</legend>
+
+          <p>
+            <label for="categoria">Categoría del incidente</label><br>
+            <select id="categoria" name="categoria" required>
+              <option value="">Seleccione una categoría</option>
+              <option value="hardware">Hardware</option>
+              <option value="software">Software</option>
+              <option value="redes">Redes e internet</option>
+              <option value="accesos">Accesos y contraseñas</option>
+              <option value="plataformas">Plataformas institucionales</option>
+              <option value="otro">Otro</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="prioridad">Prioridad</label><br>
+            <select id="prioridad" name="prioridad" required>
+              <option value="">Seleccione la prioridad</option>
+              <option value="baja">Baja</option>
+              <option value="media">Media</option>
+              <option value="alta">Alta</option>
+              <option value="critica">Crítica</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="fecha">Fecha del incidente</label><br>
+            <input type="date" id="fecha" name="fecha" required>
+          </p>
+
+          <p>
+            <label for="titulo">Título breve del incidente</label><br>
+            <input type="text" id="titulo" name="titulo" required minlength="5" maxlength="100">
+          </p>
+
+          <p>
+            <label for="descripcion">Descripción detallada</label><br>
+            <textarea id="descripcion" name="descripcion" rows="8" cols="50" required minlength="20" maxlength="800"></textarea>
+          </p>
+
+          <p>
+            <label for="archivo">Evidencia opcional</label><br>
+            <input type="file" id="archivo" name="archivo" accept="image/*,.pdf">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Confirmación</legend>
+
+          <p>
+            <input type="checkbox" id="confirmacion" name="confirmacion" required>
+            <label for="confirmacion">Confirmo que la información registrada es correcta.</label>
+          </p>
+
+          <p>
+            <button type="submit">Enviar reporte</button>
+            <button type="reset">Limpiar formulario</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <aside aria-labelledby="ayuda">
+      <h2 id="ayuda">Recomendaciones para el reporte</h2>
+      <ul>
+        <li>Explique qué estaba haciendo antes de que ocurriera la falla.</li>
+        <li>Indique si el problema afecta a una persona, un área o toda la organización.</li>
+        <li>Adjunte evidencia si cuenta con capturas de pantalla o documentos.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>    
+    <p><a href="index.html">Volver al inicio</a></p>
+  </footer>
+</body>
+</html>

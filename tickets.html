@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesa de Ayuda - Tickets</title>
+</head>
+<body>
+  <header>
+    <h1>Consulta de tickets</h1>
+    <p>Listado estructural de incidentes registrados en la mesa de ayuda.</p>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reportar.html">Reportar incidente</a></li>
+        <li><a href="tickets.html" aria-current="page">Consultar tickets</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="resumen">
+      <h2 id="resumen">Resumen de tickets</h2>
+      <p>
+        La siguiente tabla muestra ejemplos de incidentes registrados, su prioridad,
+        estado actual y responsable asignado.
+      </p>
+
+      <table>
+        <caption>Reporte de tickets de soporte técnico</caption>
+        <thead>
+          <tr>
+            <th scope="col">Código</th>
+            <th scope="col">Fecha</th>
+            <th scope="col">Usuario</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Descripción</th>
+            <th scope="col">Prioridad</th>
+            <th scope="col">Estado</th>
+            <th scope="col">Responsable</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HD-001</td>
+            <td>2026-05-20</td>
+            <td>Ana Torres</td>
+            <td>Software</td>
+            <td>No puede acceder al sistema académico.</td>
+            <td>Alta</td>
+            <td>En proceso</td>
+            <td>Soporte Nivel 1</td>
+          </tr>
+          <tr>
+            <td>HD-002</td>
+            <td>2026-05-21</td>
+            <td>Carlos Pérez</td>
+            <td>Hardware</td>
+            <td>El equipo no enciende después de una actualización eléctrica.</td>
+            <td>Crítica</td>
+            <td>Asignado</td>
+            <td>Soporte Técnico</td>
+          </tr>
+          <tr>
+            <td>HD-003</td>
+            <td>2026-05-22</td>
+            <td>María Gómez</td>
+            <td>Redes e internet</td>
+            <td>Conexión intermitente en el área administrativa.</td>
+            <td>Media</td>
+            <td>Abierto</td>
+            <td>Infraestructura</td>
+          </tr>
+          <tr>
+            <td>HD-004</td>
+            <td>2026-05-23</td>
+            <td>Luis Rojas</td>
+            <td>Accesos y contraseñas</td>
+            <td>Solicitud de restablecimiento de contraseña institucional.</td>
+            <td>Baja</td>
+            <td>Cerrado</td>
+            <td>Mesa de Ayuda</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="estados">
+      <h2 id="estados">Estados del servicio</h2>
+      <dl>
+        <dt>Abierto</dt>
+        <dd>El ticket fue registrado y está pendiente de revisión.</dd>
+
+        <dt>Asignado</dt>
+        <dd>El caso ya cuenta con un responsable técnico.</dd>
+
+        <dt>En proceso</dt>
+        <dd>El equipo de soporte está trabajando en la solución.</dd>
+
+        <dt>Cerrado</dt>
+        <dd>El incidente fue solucionado y documentado.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer>   
+    <p><a href="reportar.html">Registrar un nuevo incidente</a></p>
+  </footer>
+</body>
+</html>
